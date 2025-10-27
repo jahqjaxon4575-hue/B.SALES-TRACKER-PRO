@@ -1,0 +1,19 @@
+:root{
+  --bg:#0b1220; --card:#0f1724; --accent:#16a34a; --muted:#94a3b8; --text:#e6eef8;
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter,system-ui,-apple-system,'Segoe UI',Roboto,Arial;background:var(--bg);color:var(--text)}
+.app{max-width:1100px;margin:28px auto;padding:20px}
+.header{display:flex;align-items:center;justify-content:space-between;margin-bottom:18px}
+.logo{display:flex;align-items:center;gap:12px}
+.logo .icon{width:48px;height:48px;border-radius:8px;background:linear-gradient(135deg,#0ea5a4,#0ea5b4);display:flex;align-items:center;justify-content:center;font-weight:700}
+.card{background:var(--card);padding:16px;border-radius:12px;box-shadow:0 6px 18px rgba(2,6,23,0.6);}
+.grid{display:grid;grid-template-columns:1fr 380px;gap:18px}
+.products{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.product{padding:12px;border-radius:10px;background:linear-gradient(180deg,rgba(255,255,255,0.02),transparent);}
+.btn{background:var(--accent);color:white;padding:8px 12px;border-radius:8px;border:none;cursor:pointer}
+.small{font-size:13px;color:var(--muted)}
+.inputs input, .inputs select{width:100%;padding:8px;margin-top:6px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:var(--text)}
+.notice{background:#1f2937;padding:8px;border-radius:8px;color:var(--muted);font-size:13px;margin-top:8px}
+.footer{margin-top:18px;text-align:center;color:var(--muted);font-size:13px}
+.token-pill{background:#0b1220;border:1px dashed rgba(255,255,255,0.04);padding:6px 8px;border-radius:999px;font-size:12px;color:var(--muted)}

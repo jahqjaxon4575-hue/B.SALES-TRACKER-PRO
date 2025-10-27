@@ -1,0 +1,9 @@
+{
+  "name": "sales-tracker-vercel-full",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "echo \"No build step - static frontend\"",
+    "start": "vercel dev"
+  }
+}
